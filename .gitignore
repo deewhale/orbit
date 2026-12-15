@@ -1,0 +1,9 @@
+runs/
+work/
+__pycache__/
+.env*
+
+.venv/
+node_modules/
+.DS_Store
+*.pyc
